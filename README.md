@@ -1,6 +1,6 @@
 # 📊 Hospital Case-Mix & Revenue Dashboard (Power BI)
 
-> **Graduation Project (Data-Analysis part)** — Computer Science, MTI University.
+> **Graduation Project (Data-Analysis part)** — AI Diploma, Instant Software Solutions.
 > AI part: [CareScreen-AI](https://github.com/Emad-Mahmoud21/CareScreen-AI)
 
 Turning a monthly spreadsheet of **500 patient cases** into a 2-page Power BI dashboard that shows management not only *who* was treated, but *what the business earns and where beds are lost* — built from a formal BRD.
